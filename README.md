@@ -3,13 +3,13 @@
 Học phần Mật mã học / Mã hóa và ứng dụng - HUIT
 
 ## Thành viên
-| Nguyễn Gia Thịnh | 2033240326 | Vai trò |
+| Tên Sinh Viên|MSSV| Vai trò |
 |---|---|---|
-| (nhóm trưởng) | | Lõi giao thức |
-| | | Server và quản lý trạng thái |
-| | | Kiểm thử và tấn công mô phỏng |
-| | | Benchmark và phân tích số liệu |
-| | | Tài liệu, slide và demo |
+|Nguyễn Gia Thịnh |2033240326 | Lõi giao thức |
+|Vũ Bá Thành | | Server và quản lý trạng thái |
+|Nguyễn Hưng Thịnh |2033240327 | Kiểm thử và tấn công mô phỏng |
+|Nguyễn Đình Cường | | Benchmark và phân tích số liệu |
+|Lê Gia Thịnh |2033240324 | Tài liệu, slide và demo |
 
 ## Môi trường
 - Python 3.12 (cả nhóm dùng cùng phiên bản)
