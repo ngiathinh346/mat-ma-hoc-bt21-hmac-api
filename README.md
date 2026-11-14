@@ -8,7 +8,7 @@ Học phần Mật mã học / Mã hóa và ứng dụng - HUIT
 |Nguyễn Gia Thịnh |2033240326 | Lõi giao thức |
 |Vũ Bá Thành | | Server và quản lý trạng thái |
 |Nguyễn Hưng Thịnh |2033240327 | Kiểm thử và tấn công mô phỏng |
-|Nguyễn Đình Cường | | Benchmark và phân tích số liệu |
+|Nguyễn Đình Cường |2033240047| Benchmark và phân tích số liệu |
 |Lê Gia Thịnh |2033240324 | Tài liệu, slide và demo |
 
 ## Môi trường
