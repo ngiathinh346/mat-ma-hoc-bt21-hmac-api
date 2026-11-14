@@ -30,4 +30,4 @@ Học phần Mật mã học / Mã hóa và ứng dụng - HUIT
 - Không push thẳng lên `main`. Mỗi việc một Issue, một nhánh, một Pull Request.
 - Cần ít nhất 1 người review trước khi merge.
 - Không commit khóa, mật khẩu, file `.env`.
-- Đặc tả giao thức: `docs/spec-v0.1.md`
+- Đặc tả giao thức: `docs/spec-v1.0.md`
