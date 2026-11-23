@@ -18,7 +18,7 @@ def test_summary_mean_and_sample_std():
     row = rec.summary()[0]
     assert row["n"] == 4
     assert row["mean"] == 2.5
-    assert abs(row["std"] - 1.2909944) < 1e-6   # độ lệch chuẩn MẪU (chia n-1)
+    assert abs(row["std"] - 1.2909944) < 1e-6   # độ lệch chuẩn mẫu (chia n-1)
 
 
 def test_write_files(tmp_path):
