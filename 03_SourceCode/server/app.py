@@ -13,6 +13,7 @@ from werkzeug.exceptions import HTTPException, RequestEntityTooLarge
 from hmacauth import DEFAULT_WINDOW, PUBLIC_ERROR, PUBLIC_STATUS, Request, verify_request
 
 from . import errors
+from .nonce_store import NonceStore
 from .payments import PAYMENT_ID_RE, PaymentStore, parse_payment
 
 log = logging.getLogger("hmacserver")
@@ -34,7 +35,7 @@ def _error(pair):
 
 def create_app(
     key_store,
-    nonce_store,
+    nonce_store=None,
     payment_store: Optional[PaymentStore] = None,
     window: float = DEFAULT_WINDOW,
     clock: Callable[[], float] = time.time,
@@ -43,6 +44,7 @@ def create_app(
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = errors.MAX_BODY_BYTES
     payments = payment_store or PaymentStore()
+    nonce_store = nonce_store if nonce_store is not None else NonceStore(clock=clock)
 
     @app.before_request
     def authenticate():
