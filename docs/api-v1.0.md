@@ -91,3 +91,37 @@ Content-Type: application/json
 
 {"error":"unauthorized"}
 ```
+
+## 6. Chạy server và client mẫu
+
+```
+# 1. Sinh khóa (file nằm trong keys/, đã gitignore; lệnh không in khóa ra màn hình)
+python -m server.keygen keys/keys.json client-a
+
+# 2. Chạy server (từ thư mục 03_SourceCode)
+python -m server --keys keys/keys.json --port 8000 --window 60
+```
+
+Client mẫu (`client/client.py`):
+
+```python
+from client.client import ApiClient
+from client.clock import SyncedClock
+from server.key_store import InMemoryKeyStore
+
+key = InMemoryKeyStore.from_file("keys/keys.json").get("client-a").key
+clock = SyncedClock()
+c = ApiClient("http://127.0.0.1:8000", "client-a", key, clock=clock)
+r = c.create_payment("acc-1", "acc-2", 100, "VND")
+if r.status_code == 401:        # có thể lệch đồng hồ: lấy giờ server từ header Date rồi thử lại
+    clock.sync_from_response(r)
+```
+
+## 7. Nonce store và sai số đồng hồ
+
+- Cửa sổ: `|now - timestamp| <= W` (mặc định W = 60 s, gồm cả hai đầu mút).
+- Nonce chỉ được ghi **sau khi chữ ký đúng**; TTL = `2W`; tách theo `key_id`; `check_and_add` nguyên tử (một khóa khóa luồng cho cả bước kiểm tra và ghi).
+- Nonce còn hiệu lực đến hết thời điểm hết hạn (so sánh `<`), để không có khoảnh khắc nào request còn trong cửa sổ mà nonce đã bị quên.
+- Bản ghi quá hạn được xóa mỗi lần gọi (heap theo thời điểm hết hạn). Mỗi `key_id` tối đa 100 000 nonce còn hạn; vượt mức thì từ chối (fail-closed, lý do `internal_error` trong log).
+- Client lệch đồng hồ quá W bị `401`; `SyncedClock` ước lượng độ lệch từ header `Date` của server (kể cả trên phản hồi `401`).
+- Giới hạn: nonce store nằm trong bộ nhớ, mất khi khởi động lại (xem spec mục 8).
