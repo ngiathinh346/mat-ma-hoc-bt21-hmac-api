@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<rect width="760" height="470" fill="#FFFFFF"/>
+<text x="380.0" y="30.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">Số nonce còn hạn trong store theo W</text>
+<line x1="90" y1="378.0" x2="730" y2="378.0" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="382.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">0</text>
+<line x1="90" y1="299.0" x2="730" y2="299.0" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="303.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">2,000</text>
+<line x1="90" y1="220.0" x2="730" y2="220.0" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="224.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">4,000</text>
+<line x1="90" y1="141.0" x2="730" y2="141.0" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="145.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">6,000</text>
+<line x1="90" y1="62.0" x2="730" y2="62.0" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="66.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">8,000</text>
+<line x1="90" y1="62" x2="90" y2="378" stroke="#222222"/>
+<line x1="90" y1="378" x2="730" y2="378" stroke="#222222"/>
+<rect x="126.0" y="354.4" width="88.0" height="23.6" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<line x1="170.0" y1="353.4" x2="170.0" y2="355.5" stroke="#222222" stroke-width="1.4"/>
+<line x1="164.0" y1="353.4" x2="176.0" y2="353.4" stroke="#222222" stroke-width="1.4"/>
+<line x1="164.0" y1="355.5" x2="176.0" y2="355.5" stroke="#222222" stroke-width="1.4"/>
+<text x="170.0" y="346.4" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">596.4 ± 26.43</text>
+<text x="170.0" y="398.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">W=30s</text>
+<rect x="286.0" y="330.9" width="88.0" height="47.1" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<line x1="330.0" y1="329.5" x2="330.0" y2="332.4" stroke="#222222" stroke-width="1.4"/>
+<line x1="324.0" y1="329.5" x2="336.0" y2="329.5" stroke="#222222" stroke-width="1.4"/>
+<line x1="324.0" y1="332.4" x2="336.0" y2="332.4" stroke="#222222" stroke-width="1.4"/>
+<text x="330.0" y="322.5" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">1,192 ± 36.63</text>
+<text x="330.0" y="398.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">W=60s</text>
+<rect x="446.0" y="283.6" width="88.0" height="94.4" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<line x1="490.0" y1="281.6" x2="490.0" y2="285.6" stroke="#222222" stroke-width="1.4"/>
+<line x1="484.0" y1="281.6" x2="496.0" y2="281.6" stroke="#222222" stroke-width="1.4"/>
+<line x1="484.0" y1="285.6" x2="496.0" y2="285.6" stroke="#222222" stroke-width="1.4"/>
+<text x="490.0" y="274.6" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">2,390 ± 51.23</text>
+<text x="490.0" y="398.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">W=120s</text>
+<rect x="606.0" y="141.2" width="88.0" height="236.8" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<line x1="650.0" y1="138.4" x2="650.0" y2="144.1" stroke="#222222" stroke-width="1.4"/>
+<line x1="644.0" y1="138.4" x2="656.0" y2="138.4" stroke="#222222" stroke-width="1.4"/>
+<line x1="644.0" y1="144.1" x2="656.0" y2="144.1" stroke="#222222" stroke-width="1.4"/>
+<text x="650.0" y="131.4" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">5,994 ± 72.02</text>
+<text x="650.0" y="398.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">W=300s</text>
+<polyline points="170.0,354.3 330.0,330.6 490.0,283.2 650.0,141.0" fill="none" stroke="#C44E52" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="170.0" cy="354.3" r="4.5" fill="#C44E52"/>
+<circle cx="330.0" cy="330.6" r="4.5" fill="#C44E52"/>
+<circle cx="490.0" cy="283.2" r="4.5" fill="#C44E52"/>
+<circle cx="650.0" cy="141.0" r="4.5" fill="#C44E52"/>
+<text x="410.0" y="432.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">Cửa sổ thời gian W</text>
+<text x="24.0" y="220.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 24.0 220.0)">live_nonces (nonce)</text>
+<rect x="90" y="448" width="12" height="12" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<text x="108.0" y="458.0" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">Trung bình ± độ lệch chuẩn</text>
+<line x1="305" y1="454" x2="330" y2="454" stroke="#C44E52" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="336.0" y="458.0" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">Lý thuyết: tốc độ × 2W</text>
+<text x="730.0" y="458.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">n = 30 lần lặp</text>
+</svg>

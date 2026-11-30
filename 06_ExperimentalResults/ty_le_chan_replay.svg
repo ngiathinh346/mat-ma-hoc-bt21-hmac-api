@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<rect width="760" height="470" fill="#FFFFFF"/>
+<text x="380.0" y="30.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">Tỷ lệ chặn replay (W = 60 s)</text>
+<line x1="90" y1="378.0" x2="730" y2="378.0" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="382.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">0</text>
+<line x1="90" y1="314.8" x2="730" y2="314.8" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="318.8" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">25</text>
+<line x1="90" y1="251.6" x2="730" y2="251.6" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="255.6" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">50</text>
+<line x1="90" y1="188.4" x2="730" y2="188.4" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="192.4" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">75</text>
+<line x1="90" y1="125.2" x2="730" y2="125.2" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="129.2" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">100</text>
+<line x1="90" y1="62.0" x2="730" y2="62.0" stroke="#D9D9D9" stroke-dasharray="3,3"/>
+<text x="82.0" y="66.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">125</text>
+<line x1="90" y1="62" x2="90" y2="378" stroke="#222222"/>
+<line x1="90" y1="378" x2="730" y2="378" stroke="#222222"/>
+<rect x="190.0" y="125.2" width="120.0" height="252.8" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<text x="250.0" y="118.2" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">100.0 ± 0</text>
+<text x="250.0" y="398.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">replay_block_rate_in_window</text>
+<rect x="510.0" y="125.2" width="120.0" height="252.8" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<text x="570.0" y="118.2" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">100.0 ± 0</text>
+<text x="570.0" y="398.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">replay_block_rate_after_2W</text>
+<text x="410.0" y="432.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">Tình huống replay</text>
+<text x="24.0" y="220.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 24.0 220.0)">%</text>
+<rect x="90" y="448" width="12" height="12" fill="#4C72B0" stroke="#222222" stroke-width="0.8"/>
+<text x="108.0" y="458.0" font-size="11" text-anchor="start" font-weight="normal" fill="#222222">Trung bình ± độ lệch chuẩn</text>
+<text x="730.0" y="458.0" font-size="11" text-anchor="end" font-weight="normal" fill="#222222">n = 30 lần lặp</text>
+</svg>
