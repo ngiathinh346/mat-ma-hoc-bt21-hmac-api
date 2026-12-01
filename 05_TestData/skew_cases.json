@@ -1,0 +1,18 @@
+{
+  "_ghi_chu": "Bang ca lech dong ho va tre mang, W = 60 giay. client_clock_offset > 0: dong ho client NHANH hon server; < 0: CHAM hon. network_delay: so giay tu luc client ky den luc server nhan. Server thay d = network_delay - client_clock_offset; chap nhan khi |d| <= W.",
+  "window": 60,
+  "cases": [
+    {"name": "khong lech, khong tre", "client_clock_offset": 0, "network_delay": 0, "accepted": true},
+    {"name": "client cham dung W", "client_clock_offset": -60, "network_delay": 0, "accepted": true},
+    {"name": "client cham W+1", "client_clock_offset": -61, "network_delay": 0, "accepted": false},
+    {"name": "client nhanh dung W", "client_clock_offset": 60, "network_delay": 0, "accepted": true},
+    {"name": "client nhanh W+1", "client_clock_offset": 61, "network_delay": 0, "accepted": false},
+    {"name": "tre mang dung W", "client_clock_offset": 0, "network_delay": 60, "accepted": true},
+    {"name": "tre mang W+1", "client_clock_offset": 0, "network_delay": 61, "accepted": false},
+    {"name": "client cham 40s, tre 25s (cong don, d=65)", "client_clock_offset": -40, "network_delay": 25, "accepted": false},
+    {"name": "client cham 30s, tre 40s (cong don, d=70)", "client_clock_offset": -30, "network_delay": 40, "accepted": false},
+    {"name": "client nhanh 30s, tre 40s (bu tru, d=10)", "client_clock_offset": 30, "network_delay": 40, "accepted": true},
+    {"name": "client cham 20s, tre 40s (d=60, sat bien)", "client_clock_offset": -20, "network_delay": 40, "accepted": true},
+    {"name": "client cham 20s, tre 41s (d=61, vua qua bien)", "client_clock_offset": -20, "network_delay": 41, "accepted": false}
+  ]
+}

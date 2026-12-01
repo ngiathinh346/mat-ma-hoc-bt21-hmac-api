@@ -1,0 +1,24 @@
+{
+  "_ghi_chu": "Du lieu gia lap do nhom tu tao, khong dung du lieu that. 'valid' phai duoc server nhan (201); 'invalid' phai bi tu choi 400 sau khi da xac thuc thanh cong.",
+  "valid": [
+    {"from": "acc-1", "to": "acc-2", "amount": 150000, "currency": "VND"},
+    {"from": "ACC_003", "to": "acc-1", "amount": 1, "currency": "USD"},
+    {"from": "acc-2", "to": "acc-3", "amount": 1000000000, "currency": "VND"}
+  ],
+  "invalid": [
+    {"name": "thieu truong to va currency", "raw": "{\"from\":\"acc-1\",\"amount\":100}"},
+    {"name": "thua truong", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":100,\"currency\":\"VND\",\"note\":\"x\"}"},
+    {"name": "amount bang 0", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":0,\"currency\":\"VND\"}"},
+    {"name": "amount am", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":-5,\"currency\":\"VND\"}"},
+    {"name": "amount so thuc", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":10.5,\"currency\":\"VND\"}"},
+    {"name": "amount la chuoi", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":\"100\",\"currency\":\"VND\"}"},
+    {"name": "amount la bool", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":true,\"currency\":\"VND\"}"},
+    {"name": "amount vuot tran", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":1000000001,\"currency\":\"VND\"}"},
+    {"name": "currency khong ho tro", "raw": "{\"from\":\"acc-1\",\"to\":\"acc-2\",\"amount\":100,\"currency\":\"EUR\"}"},
+    {"name": "tai khoan co khoang trang", "raw": "{\"from\":\"acc 1\",\"to\":\"acc-2\",\"amount\":100,\"currency\":\"VND\"}"},
+    {"name": "tai khoan qua dai", "raw": "{\"from\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"to\":\"acc-2\",\"amount\":100,\"currency\":\"VND\"}"},
+    {"name": "khong phai JSON", "raw": "day khong phai json"},
+    {"name": "JSON la mang", "raw": "[1,2,3]"},
+    {"name": "body rong", "raw": ""}
+  ]
+}
