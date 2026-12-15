@@ -1,0 +1,32 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "python": "3.14.7",
+  "cpu_physical_cores": 12,
+  "cpu_logical_cores": 16,
+  "ram_total_gb": 15.78,
+  "parameters": {
+    "repeats": 30,
+    "warmup": 3,
+    "requests": 2000,
+    "windows": [
+      30,
+      60,
+      120,
+      300
+    ],
+    "skew_sigma": 20.0,
+    "delay_mean": 5.0,
+    "rate": 10.0,
+    "seed": 21,
+    "quick": false
+  },
+  "libraries": {
+    "flask": "3.1.3",
+    "requests": "2.34.2",
+    "psutil": "7.2.2",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  }
+}
