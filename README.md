@@ -36,7 +36,9 @@ python -m venv .venv
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
-
+```bash
+Update phiên bản mới (nếu chưa lên): python.exe -m pip install --upgrade pip
+```
 ## Hướng dẫn chạy nhanh
 
 ### 1. Chạy toàn bộ bộ kiểm thử (173 test)
