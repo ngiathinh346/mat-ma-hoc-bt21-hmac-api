@@ -30,4 +30,4 @@ def test_write_files(tmp_path):
     assert (tmp_path / "summary.csv").exists()
     env = json.loads((tmp_path / "environment.json").read_text(encoding="utf-8"))
     assert env["parameters"]["seed"] == 21
-    assert env["python"].startswith("3.12")
+    assert env["python"].startswith(("3.12", "3.13", "3.14"))

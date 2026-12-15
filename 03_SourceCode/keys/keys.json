@@ -1,0 +1,14 @@
+{
+  "keys": [
+    {
+      "key_id": "client-a",
+      "key": "e9220517462dfce7fc53e08065920164fc4a125f1db3de81c90eb3e97e556f1a",
+      "revoked": false
+    },
+    {
+      "key_id": "client-b",
+      "key": "62f82eedeb6b9fa44426ea4ae19854788f783082ccd7553d722c6d3cf25c9755",
+      "revoked": false
+    }
+  ]
+}
